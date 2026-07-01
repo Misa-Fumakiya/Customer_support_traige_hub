@@ -1,0 +1,52 @@
+{
+  "1": {
+    "category": "technical_support",
+    "priority": "p2",
+    "needs_human": false
+  },
+  "2": {
+    "category": "billing",
+    "priority": "p1",
+    "needs_human": false
+  },
+  "5": {
+    "category": "unknown",
+    "priority": "p3",
+    "needs_human": true
+  },
+  "6": {
+    "category": "technical_support",
+    "priority": "p2",
+    "needs_human": false
+  },
+  "7": {
+    "category": "technical_support",
+    "priority": "p0",
+    "needs_human": true
+  },
+  "8": {
+    "category": "billing",
+    "priority": "p0",
+    "needs_human": true
+  },
+  "9": {
+    "category": "unknown",
+    "priority": "p3",
+    "needs_human": true
+  },
+  "10": {
+    "category": "technical_support",
+    "priority": "p1",
+    "needs_human": true
+  },
+  "11": {
+    "category": "unknown",
+    "priority": "p3",
+    "needs_human": true
+  },
+  "30": {
+    "category": "unknown",
+    "priority": "p3",
+    "needs_human": true
+  }
+}
